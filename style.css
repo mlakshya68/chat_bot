@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  background: #2d353b;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-container {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* Chat Bubbles */
+.user-chat-box,
+.ai-chat-box {
+  width: 60%;
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.user-chat-box {
+  margin-left: auto; /* align right */
+}
+
+.user-chat-area {
+  padding: 15px;
+  background-color: black;
+  border-radius: 8px;
+  color: white;
+  margin-left: 10px;
+}
+
+.ai-chat-area {
+  padding: 15px;
+  background-color: rgb(92, 87, 87);
+  border-radius: 8px;
+  color: white;
+  margin-left: 10px;
+}
+
+.user-icon,
+.ai-icon {
+  border-radius: 50%;
+}
+
+/* Prompt Area */
+.prompt-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: #1e1e1e;
+  border-top: 1px solid #333;
+}
+
+.prompt-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.prompt-area button {
+  background: #0b84ff;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prompt-area button:hover {
+  background: #0066cc;
+}
+
+.prompt-area svg {
+  pointer-events: none;
+}
+.ai-chat-area {
+  width: 60%;
+  padding: 20px;
+  background-color: rgb(92, 87, 87);
+  color: white;
+  border-radius: 8px;
+}
+
